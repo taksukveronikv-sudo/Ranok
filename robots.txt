@@ -1,0 +1,5 @@
+# TODO: коли буде власний домен, замінити teal-dieffenbachia-6a0840.netlify.app
+User-agent: *
+Allow: /
+
+Sitemap: https://teal-dieffenbachia-6a0840.netlify.app/sitemap.xml
